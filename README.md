@@ -1,1 +1,1 @@
-https://github.com/ktmagaramova/zakrivayuschiy-teg-ad
+https://ktmagaramova.github.io/zakrivayuschiy-teg-ad/
