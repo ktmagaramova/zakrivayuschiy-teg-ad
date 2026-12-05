@@ -246,7 +246,7 @@
   background-color: var(--surface-color);
 }
 
-.save-dialog:not([open]) {
+.save-dialog:not {
   display: none;
 }
 
