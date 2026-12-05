@@ -234,20 +234,15 @@
   padding-inline: 19px;
 }
 
-.save-dialog {
-  inline-size: 357px;
-  max-inline-size: calc(100% - 34px);
-  border: 2px solid var(--accent-color);
-  padding: 30px;
-  color: var(--accent-color);
-  font-family: var(--accent-font);
-  font-size: 14px;
-  line-height: 1.5;
-  background-color: var(--surface-color);
+.save-dialog:not([open]) {
+  display: none;
 }
 
-.save-dialog:not {
-  display: none;
+.save-dialog[open] {
+  display: grid;
+  grid-template-columns: 39px 1fr;
+  align-items: center;
+  gap: 30px 20px;
 }
 
 .save-dialog[open] {
