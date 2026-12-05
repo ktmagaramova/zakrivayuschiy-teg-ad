@@ -226,6 +226,14 @@
   overflow: visible;
 }
 
+.save-button {
+  margin-block-start: 50px;
+  margin-inline: auto;
+  min-block-size: 55px;
+  padding-block: 15px;
+  padding-inline: 19px;
+}
+
 .save-dialog {
   display: none;
   inline-size: 357px;
