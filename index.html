@@ -254,13 +254,23 @@
           </article>
         </li>
       </ul>
-      <button class="button save-button" type="button" aria-haspopup="dialog" aria-controls="save-dialog">
-        <svg class="button__icon" aria-hidden="true" viewBox="0 0 39 39"><use href="#floppy" /></svg>
+      <button
+        class="button save-button"
+        type="button"
+        aria-haspopup="dialog"
+        aria-controls="save-dialog"
+        onclick="document.getElementById('save-dialog').showModal()"
+      >
+        <svg class="button__icon" aria-hidden="true" viewBox="0 0 39 39">
+          <use href="#floppy" />
+        </svg>
         <span class="button__text">Сохранить на память</span>
       </button>
     </main>
-    <dialog class="save-dialog" id="save-dialog" aria-labelledby="save-dialog-text">
-      <svg class="save-dialog__icon" aria-hidden="true" viewBox="0 0 39 39"><use href="#floppy" /></svg>
+    <dialog id="save-dialog" aria-labelledby="save-dialog-text">
+      <svg class="save-dialog__icon" aria-hidden="true" viewBox="0 0 39 39">
+        <use href="#floppy" />
+      </svg>
       <p class="save-dialog__text" id="save-dialog-text">Вставьте дискету, чтобы сохранить</p>
       <form class="save-dialog__form" method="dialog">
         <button class="button save-dialog__button" type="submit" autofocus>
@@ -269,6 +279,5 @@
       </form>
     </dialog>
     <script src="./scripts/like.js"></script>
-    <script src="./scripts/interactions.js"></script>
   </body>
 </html>
