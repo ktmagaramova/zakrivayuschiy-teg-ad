@@ -234,7 +234,7 @@
   padding-inline: 19px;
 }
 
-.save-dialog {
+dialog {
   display: none;
   inline-size: 357px;
   max-inline-size: calc(100% - 34px);
@@ -247,14 +247,14 @@
   background-color: var(--surface-color);
 }
 
-.save-dialog[open] {
+dialog[open] {
   display: grid;
   grid-template-columns: 39px 1fr;
   align-items: center;
   gap: 30px 20px;
 }
 
-.save-dialog::backdrop {
+dialog::backdrop {
   background-color: rgb(0 0 0 / 75%);
 }
 
@@ -267,6 +267,7 @@
 .save-dialog__text {
   min-inline-size: 0;
   overflow-wrap: anywhere;
+  font-family: var(--accent-font);
   text-transform: uppercase;
 }
 
@@ -280,7 +281,7 @@
   text-transform: uppercase;
 }
 
-.page:has(.save-dialog[open]) {
+.page:has(dialog[open]) {
   overflow: hidden;
 }
 
@@ -301,5 +302,9 @@
   .save-button .button__icon {
     inline-size: 28px;
     block-size: 28px;
+  }
+
+  dialog {
+    padding-inline: 40px;
   }
 }
